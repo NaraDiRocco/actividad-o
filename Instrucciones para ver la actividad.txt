@@ -1,0 +1,9 @@
+ACTIVIDAD: ALIMENTA AL OSO
+
+OPCION 1:
+- Abrir index.html con doble click
+
+Archivos necesarios:
+- index.html
+- styles.css
+- script.js

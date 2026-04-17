@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alimenta al Oso con la letra O</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="activity">
+      <h1>Alimenta al oso</h1>
+      <p class="instructions">
+        El oso solo come <strong>/o/</strong>. Ayuda a encontrarlas
+      </p>
+
+      <section class="game-zone">
+        <div class="bear" id="bear">
+          <div class="ears">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="eyes">
+            <span></span>
+            <span></span>
+          </div>
+          <div class="snout">
+            <span class="nose"></span>
+          </div>
+          <div class="mouth" id="mouth" aria-label="Boca del oso"></div>
+        </div>
+      </section>
+
+      <section class="tray" id="tray" aria-label="Opciones para tocar"></section>
+
+      <p class="feedback" id="feedback">Toca un carácter para enviarlo a la boca.</p>
+      <p class="score">Aciertos: <span id="score">0</span></p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
