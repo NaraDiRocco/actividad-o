@@ -53,7 +53,7 @@ function createToken(char) {
         score += 1;
         usedCount += 1;
         scoreEl.textContent = String(score);
-        feedback.textContent = "¡Bien! El oso comió la letra o.";
+        feedback.textContent = "El oso se comio /o/";
         mouth.classList.remove("bad-drop");
         mouth.classList.add("good-drop", "eating");
         bear.classList.add("eat-effect");
